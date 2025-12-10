@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mentor Application Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #FDF3E7;
+            color: #512C16;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #F5A623;
+        }
+        form {
+            background-color: #ffffff;
+            border: 2px solid #F5A623;
+            border-radius: 10px;
+            padding: 20px;
+            max-width: 700px;
+            margin: auto;
+        }
+        label {
+            display: block;
+            margin: 10px 0 5px;
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+        input[type="checkbox"] {
+            margin-right: 10px;
+        }
+        .form-section {
+            margin-bottom: 30px;
+        }
+        input[type="submit"] {
+            background-color: #F5A623;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #A35B27;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mentor Application Form</h1>
+    <form action="https://mojatu--partial.sandbox.my.salesforce.com/servlet/servlet.WebToCase?encoding=UTF-8&orgId=00DO500000UwCCP" method="POST">
+        
+        <!-- Hidden Fields -->
+        <input type="hidden" name="orgid" value="00DO500000UwCCP">
+        <input type="hidden" name="retURL" value="http://mojatu--partial--c.sandbox.vf.force.com/apex/Thank_you">
+        <input type="hidden" name="recordType" value="012O5000004yfijIAA">
+        <input type="hidden" name="Origin" value="Web">
+        <input type="hidden" name="external" value="1">
+        <input type="hidden" name="00NO500000LOLAT" value="Mentor Form">
+
+        <div class="form-section">
+            <label for="first_name">First Name</label>
+            <input id="00NO500000GfVTF" name="00NO500000GfVTF" type="text" maxlength="22" required>
+
+            <label for="last_name">Last Name</label>
+            <input id="00NO500000GfVUr" name="00NO500000GfVUr" type="text" maxlength="22" required>
+
+            <label for="email">Email Address</label>
+            <input id="00NO500000IeWeN" name="00NO500000IeWeN" type="email" maxlength="80" required>
+
+            <label for="phone">Phone</label>
+            <input id="00NO500000Ieh8j" name="00NO500000Ieh8j" type="tel" maxlength="40">
+        </div>
+
+        <div class="form-section">
+            <label for="city">City</label>
+            <input id="00NO500000GvNuj" name="00NO500000GvNuj" type="text" maxlength="22">
+
+            <label for="country">Country</label>
+            <input id="00NO500000GvOE5" name="00NO500000GvOE5" type="text" maxlength="22">
+
+            <label for="experience">Career Experience & Areas of Expertise</label>
+            <textarea id="00NO500000GvNt7" name="00NO500000GvNt7" rows="4"></textarea>
+
+            <label for="mentorship_experience">Mentorship Experience</label>
+            <select id="00NO500000GvOdt" name="00NO500000GvOdt">
+                <option value="">--None--</option>
+                <option value="Yes">Yes</option>
+                <option value="No">No</option>
+            </select>
+
+            <label for="commitment">Time Commitment (hours per week)</label>
+            <input id="00NO500000GvOh7" name="00NO500000GvOh7" type="text" maxlength="22">
+
+            <label for="type">Long-Term or Short-Term Mentorship?</label>
+            <textarea id="00NO500000GvOSb" name="00NO500000GvOSb" rows="3"></textarea>
+
+            <label for="virtual">Comfortable with Virtual Mentoring?</label>
+            <select id="00NO500000GvNzZ" name="00NO500000GvNzZ">
+                <option value="">--None--</option>
+                <option value="Yes">Yes</option>
+                <option value="No">No</option>
+            </select>
+
+            <label for="why">Why Are You Interested in Mentorship?</label>
+            <textarea id="00NO500000GvOkL" name="00NO500000GvOkL" rows="4"></textarea>
+
+            <label for="not_comfortable">Areas You Are Not Comfortable Providing</label>
+            <textarea id="00NO500000GvNmf" name="00NO500000GvNmf" rows="3"></textarea>
+        </div>
+
+        <div class="form-section">
+            <label><input type="checkbox" id="00NO500000EIJKH" name="00NO500000EIJKH" value="1"> Employment Preparation (Skill)</label>
+            <label><input type="checkbox" id="00NO500000EIJDp" name="00NO500000EIJDp" value="1"> Management of Time (Skill)</label>
+            <label><input type="checkbox" id="00NO500000EIK6f" name="00NO500000EIK6f" value="1"> University Life and Adaptation</label>
+            <label><input type="checkbox" id="00NO500000EIJwz" name="00NO500000EIJwz" value="1"> Work/School Life Balance</label>
+            <label><input type="checkbox" id="00NO500000EIJaP" name="00NO500000EIJaP" value="1"> Exposure to Tech Developments</label>
+            <label><input type="checkbox" id="00NO500000EIJnJ" name="00NO500000EIJnJ" value="1"> General and Emotional Assistance</label>
+            <label><input type="checkbox" id="00NO500000GvO7d" name="00NO500000GvO7d" value="1"> Confirm Comfort with Emotional Support</label>
+            <label><input type="checkbox" id="00NO500000GvGJn" name="00NO500000GvGJn" value="1"> Emotional Support Agreement</label>
+            <label><input type="checkbox" id="00NO500000DSYFN" name="00NO500000DSYFN" value="1"> Commitment Agreement</label>
+        </div>
+
+        <input type="submit" value="Submit Mentor Application">
+    </form>
+</body>
+</html>
